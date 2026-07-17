@@ -1,0 +1,137 @@
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #E5E5E5; 
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    height: 1200px;
+    max-width: 1690px;
+    background: #FFFFFF;
+    padding: 80px;
+    border: 1px solid #3B82F6; 
+}
+
+.main-title {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 60px;
+    color: #000000;
+}
+
+.section {
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #3B82F6; 
+    color: #000000;
+}
+
+/* Color Grid Layout */
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.color-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Base Swatch Properties applied to all 4 boxes */
+.color-swatch {
+    height: 107px;
+    align-self: stretch;
+    margin-bottom: 16px;
+}
+
+/* Individual Box Properties */
+.swatch-1 {
+    background: #FFF;
+    border: 1px solid #171717;
+}
+
+.swatch-2 {
+    background: #171717;
+}
+
+.swatch-3 {
+    background: #525252;
+}
+
+.swatch-4 {
+    background: linear-gradient(148deg, #F9FAFB 8.89%, #D2D6DB 100.48%);
+}
+
+/* Color Code Details */
+.color-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+    color: #525252;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail-row span:first-child {
+    font-weight: 600;
+    color: #171717;
+    text-transform: uppercase;
+}
+
+.detail-row span:last-child {
+    text-align: right;
+}
+
+/* Typography Section Layout */
+.typography-samples {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.type-label {
+    font-size: 12px;
+    color: #3B82F6; 
+    margin-bottom: 4px;
+}
+
+.type-example {
+    color: #171717;
+}
+
+/* Specific Typography Classes */
+.text-20 {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.text-16 {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.text-14 {
+    font-size: 14px;
+    line-height: 1.5;
+}
